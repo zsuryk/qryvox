@@ -23,7 +23,7 @@ because no prompt knowledge leaks to the analyst. Concretely:
 
 ## Quickstart
 
-Requires Node 22+ and pnpm (the repo pins pnpm 12.8.1).
+Requires Node 22+ and pnpm (the repo pins pnpm 12.10.0).
 
 ```bash
 git clone <repo-url> qryvox
